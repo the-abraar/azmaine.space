@@ -1,6 +1,6 @@
 # azmaine.space
 
-Static portfolio for Sayad Azmaine, served by GitHub Pages at https://azmaine.space.
+Static portfolio for Sayad Azmaine, built by GitHub Pages for https://azmaine.space, which does not resolve yet; the preview is at https://www.blankframe.tech/people/azmaine/.
 
 - `/` — music persona (`index.html`)
 - `/professional/` — research / content / marketing persona
